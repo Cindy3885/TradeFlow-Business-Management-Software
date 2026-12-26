@@ -210,22 +210,6 @@ Her purpose is to make TradeFlow more approachable and easier to use.
 
 ---
 
-# 📸 Application Screenshots
-
-### TradeFlow — Application Overview
-
-![TradeFlow Screenshot 1](trade1.png)
-
-### TradeFlow — Business Management
-
-![TradeFlow Screenshot 2](trade2.png)
-
-### TradeFlow — Application Interface
-
-![TradeFlow Screenshot 3](trade3.png)
-
----
-
 # 🧰 Core Features and Modules
 
 TradeFlow is designed around the operational needs of small trade and service businesses.
