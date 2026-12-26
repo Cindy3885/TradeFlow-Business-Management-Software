@@ -936,6 +936,15 @@ The long-term focus is to deliver complete, dependable business workflows while 
 
 ---
 
+![TradeFlow Screenshot 1](https://raw.githubusercontent.com/Cindy3885/TradeFlow-Business-Management-Software/main/TF1.png)
+
+![TradeFlow Screenshot 2](https://raw.githubusercontent.com/Cindy3885/TradeFlow-Business-Management-Software/main/TF2.png)
+
+![TradeFlow Screenshot 3](https://raw.githubusercontent.com/Cindy3885/TradeFlow-Business-Management-Software/main/TF3.png)
+
+![TradeFlow Screenshot 4](https://raw.githubusercontent.com/Cindy3885/TradeFlow-Business-Management-Software/main/TF4.png)
+
+
 # 🌐 Live Application
 
 **[Launch TradeFlow](https://tradeflow-c7a.pages.dev/)**
