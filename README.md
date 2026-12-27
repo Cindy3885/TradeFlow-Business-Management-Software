@@ -32,7 +32,7 @@ The central idea is simple:
 
 TradeFlow is designed to work for a one-person business without unnecessary setup, while also accommodating small teams and businesses with employees or subcontractors.
 
-It is not intended to become an enterprise ERP system or an unnecessarily complicated CRM.
+It is not an enterprise ERP system or an unnecessarily complicated CRM.
 
 It is designed around the real working day of a tradesperson.
 
@@ -52,7 +52,7 @@ These questions shape the application, its dashboard, its workflows and its buil
 
 ## 1. Simplicity First
 
-Business software should not require a business owner to become a software expert.
+Business software does not require a business owner to become a software expert.
 
 TradeFlow prioritises:
 
@@ -79,7 +79,7 @@ For example:
 
 ## 2. Guided Functionality
 
-TradeFlow should guide users through important activities rather than simply presenting them with forms and expecting them to understand everything.
+TradeFlow guides users through important activities rather than simply presenting them with forms and expecting them to understand everything.
 
 Important workflows are designed to explain:
 
@@ -93,7 +93,7 @@ Contextual help and straightforward instructions are central to the experience.
 
 ## 3. One Connected Application
 
-Business information should flow naturally between related activities.
+Business information flow naturally between related activities.
 
 For example:
 
@@ -112,7 +112,7 @@ TradeFlow can calculate, prepare, suggest and remind.
 
 However, important business decisions remain under the user's control.
 
-The application must not silently:
+The application does not silently:
 
 - Issue invoices.
 - Approve quotations.
@@ -159,19 +159,18 @@ Each action is intended to explain:
 - What the recommended next step is.
 - How the user can complete that action.
 
-Where practical, actions should provide a direct route to the relevant functionality.
-
-Users should be able to snooze or dismiss appropriate reminders, while completed actions should disappear automatically when their underlying conditions are resolved.
+Where practical, actions provide a direct route to the relevant functionality.
 
 The objective is to help business owners prioritise their day without having to search through multiple sections of the application.
 
 **What's Next? is designed to be rule-based and independent of paid AI services.**
 
+
 ## 2. Meet Tye — The TradeFlow Guide
 
 Every good guide deserves a face.
 
-Meet Tye, the illustrated female mascot and built-in TradeFlow Guide.
+Meet Tye, the illustrated female mascot and built-in TradeFlow Guide (not AI)
 
 Tye has a distinctive visual identity:
 
@@ -370,9 +369,9 @@ The intention is to support real-world job changes without building a complicate
 
 ## 6. Suppliers, Purchases and Materials
 
-Purchasing should be practical and flexible.
+Purchasing is practical and flexible.
 
-Users should be able to:
+Users are be able to:
 
 - Add suppliers.
 - Record purchases directly.
@@ -464,11 +463,9 @@ Invoice details include:
 - Total.
 - Payment instructions.
 
-Known business and customer information should be populated automatically wherever practical.
+Issued invoices retain their financial history.
 
-Issued invoices must retain their financial history.
-
-Corrections should use appropriate adjustment or credit-note records rather than silently changing issued documents.
+Corrections use appropriate adjustment or credit-note records rather than silently changing issued documents.
 
 Recording a payment must not be confused with bank verification or confirmation that funds have cleared.
 
@@ -512,7 +509,6 @@ Templates are designed to:
 
 TradeFlow does not require paid WhatsApp or SMS API subscriptions for basic message preparation.
 
-Copying or preparing a message must never be falsely recorded as sending or delivering it.
 
 ## 10. Documents and Photographs
 
@@ -535,7 +531,7 @@ Automated OCR and document extraction are deliberately deferred. Users should be
 
 ## 11. Accountant Handover
 
-TradeFlow is an operational business-management application, not a replacement for a full accounting package.
+TradeFlow is an operational business-management application, not a replacement for a full accounting package - it however can be integrated with FinFlow. 
 
 Its purpose is to organise business and financial information so that it can be handed over for bookkeeping.
 
@@ -558,7 +554,7 @@ Intended export formats include:
 - Excel-compatible files.
 - Supporting document downloads where practical.
 
-Missing information should be clearly identified.
+Missing information are clearly identified.
 
 TradeFlow does not claim to perform bank reconciliation, prepare tax returns or replace professional bookkeeping.
 
@@ -585,9 +581,6 @@ The guided import process is designed to:
 7. Require confirmation before importing.
 8. Display import results.
 
-Users should also be able to export their business information.
-
-A dependable migration process is prioritised over numerous unfinished direct integrations.
 
 ## 13. Offline Capability
 
@@ -700,11 +693,8 @@ The intended integration approach includes:
 
 Users must authorise the connection.
 
-Successful transfers must be confirmed by the receiving application.
+TradeFlow should continue functioning normally if FinFlow is not connected. Its own Accountant Handover and export functionality must remain available.
 
-TradeFlow must continue functioning normally if FinFlow is not connected. Its own Accountant Handover and export functionality must remain available.
-
-**The complete live integration is separate from integration readiness and must only be described as operational once it has been implemented and tested.**
 
 ### Explore FinFlow
 
@@ -867,7 +857,6 @@ The development uses modern web technologies and a modular application structure
 
 The architecture is intended to support persistent data, secure authentication, connected business records, structured APIs and practical offline functionality.
 
-Specific capabilities should be considered implemented only where they have been built and verified in the application.
 
 ---
 
@@ -914,7 +903,6 @@ Development and testing should distinguish between:
 - **In development:** Functionality currently being built or refined.
 - **Planned:** Functionality included in the product vision but not yet implemented.
 
-A screen or button is not proof that a feature works.
 
 The long-term focus is to deliver complete, dependable business workflows while preserving TradeFlow's defining principle: simplicity.
 
